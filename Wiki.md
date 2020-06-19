@@ -1,6 +1,6 @@
 # Pac-Rem
 
-## Philosophy - 
+## Philosophy
 
 My cat is named Rembrandt. He is really cute. Like, SO cute. I wanted to honour him with this game.
 
