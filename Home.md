@@ -6,7 +6,7 @@ My cat is named Rembrandt. He is really cute. Like, SO cute. I wanted to honour 
 
 ## Easter Eggs
 
-Try the Konami Code before you start! U U D D L R B A
+Try the Konami Code before you start! U U D D L R L R B A
 
 ## Issues
 
